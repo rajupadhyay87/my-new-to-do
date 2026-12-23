@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task list</title>
+    <link rel="stylesheet" href="/style.css">
+
+
+</head>
+<body>
+    <%- include('navbar')%>
+   <div class="container">
+     <h1>Task List page</h1>
+     <ul class="task-list">
+        <% for(let task=0;task<result.length;task++) {%>
+            <li class="task-item">
+                <h3 class="task-tittle">
+                    <%=result[task].task%>
+                </h3>
+                <p class="task-description">
+                    <%=result[task].Description%>
+                </p>
+            </li>
+            <%}%>
+     </ul>
+   </div>
+    
+</body>
+</html>
